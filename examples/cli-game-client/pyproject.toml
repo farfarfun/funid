@@ -1,0 +1,17 @@
+[project]
+name = "funid-example-cli-game-client"
+version = "0.1.0"
+description = "Public Client PKCE S256 + RFC 8252 loopback login and API JWKS verifier for fungame/CLI"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28.0",
+    "joserfc>=1.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

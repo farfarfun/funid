@@ -1,0 +1,26 @@
+[project]
+name = "funid-example-fastapi-vue"
+version = "0.1.0"
+description = "farfarfun Casdoor OIDC integration reference (FastAPI + SQLAlchemy + Authlib)"
+requires-python = ">=3.12"
+dependencies = [
+    "aiosqlite>=0.20.0",
+    "authlib>=1.6.0",
+    "fastapi>=0.115.0",
+    "httpx>=0.28.0",
+    "itsdangerous>=2.2.0",
+    "joserfc>=1.0.0",
+    "sqlalchemy[asyncio]>=2.0.36",
+    "uvicorn>=0.34.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.25.0",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+pythonpath = ["."]

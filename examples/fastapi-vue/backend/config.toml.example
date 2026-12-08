@@ -1,0 +1,11 @@
+# 复制到 ~/.farfarfun/myapp/config.toml 并执行 chmod 600
+oidc_issuer = "https://id.farfarfun.com"
+oidc_client_id = "myapp"
+oidc_client_secret = "replace-with-client-secret"
+oidc_redirect_uri = "https://myapp.farfarfun.com/api/v1/auth/oidc/callback"
+oidc_admin_subject = "replace-with-admin-id-token-sub"
+oidc_timeout_seconds = 120
+
+session_secret = "replace-with-openssl-rand-hex-32"
+session_max_age = 2592000
+session_cookie_secure = true

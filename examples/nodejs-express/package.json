@@ -1,0 +1,15 @@
+{
+  "name": "funid-example-nodejs-express",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-session": "^1.18.1",
+    "openid-client": "^6.6.0"
+  }
+}

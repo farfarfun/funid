@@ -1,0 +1,29 @@
+# /etc/caddy/Caddyfile 参考配置
+# 使用前请将域名与端口替换为实际值，并通过 `sudo caddy validate --config /etc/caddy/Caddyfile` 校验。
+
+# 1. 统一认证中心（Casdoor，由 fundeploy service casdoor 管理，默认监听 8805）
+#    请务必在主机防火墙与云安全组中阻止公网直连 TCP 8805！
+id.farfarfun.com {
+    reverse_proxy 127.0.0.1:8805
+}
+
+# 2. Funflix 示例（前端静态 + API 反代）
+flix.farfarfun.com {
+    # API 与 OIDC 回调必须转发至后端服务
+    handle /api/* {
+        reverse_proxy 127.0.0.1:18810
+    }
+    handle {
+        reverse_proxy 127.0.0.1:18811
+    }
+}
+
+# 3. Funread 示例（单后端直接托管或前后端分离）
+read.farfarfun.com {
+    reverse_proxy 127.0.0.1:18820
+}
+
+# 4. Fungame Web / API 示例
+game.farfarfun.com {
+    reverse_proxy 127.0.0.1:18830
+}

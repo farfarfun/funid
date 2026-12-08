@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+*.db
+*.sqlite3
+
+# Node.js
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+
+# Local secrets & runtime configs (NEVER commit real secrets)
+.env
+.env.local
+config.toml
+*.pem
+*.key
+*.crt
+appPrivateKey.txt
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
